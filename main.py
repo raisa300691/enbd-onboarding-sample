@@ -9,6 +9,7 @@ def init_spark() -> SparkSession:
         .master("local[*]") \
         .getOrCreate()
 
+print("LOG: Starting the Spark Pipeline...")
 
 def run_pipeline():
     spark = init_spark()
